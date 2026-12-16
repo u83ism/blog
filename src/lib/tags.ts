@@ -21,6 +21,7 @@ export const tags = [
   'サイト運営',
   'Web技術',
   'ITギョーカイ',
+  'Vtuber',
   '経営論',
   '思想',
   'ビジネス',
@@ -41,6 +42,7 @@ export const tags = [
   'サモンナイト',
   '聖なるかな',
   'SlayTheSpire',
+  'Civilization',
   // 音ゲー機種
   'DDR',
   'ポップンミュージック',
